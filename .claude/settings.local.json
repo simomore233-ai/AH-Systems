@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -s http://localhost:3000/)",
+      "Bash(curl -s http://localhost:3000/verandas)",
+      "Bash(curl -s http://localhost:3000/contact)",
+      "Bash(mkdir -p \"C:/Users/osama/OneDrive/Desktop/AHsystems/.claude\")",
+      "mcp__Claude_Preview__preview_start",
+      "PowerShell($proc = Get-NetTCPConnection -LocalPort 3000 -ErrorAction SilentlyContinue | Select-Object -First 1 -ExpandProperty OwningProcess; if \\($proc\\) { Stop-Process -Id $proc -Force; \"Killed PID $proc\" } else { \"Nothing on port 3000\" })",
+      "Bash(curl -s http://localhost:3000/admin/login)",
+      "Bash(curl -s -L -o /dev/null -w \"%{http_code} %{url_effective}\" http://localhost:3000/admin)",
+      "Bash(curl -s http://localhost:3000/configurator)",
+      "Bash(curl -s http://localhost:3000/admin)",
+      "Bash(curl -v -L -o /dev/null http://localhost:3000/admin)",
+      "Bash(curl -v http://localhost:3000/admin)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code} %{redirect_url}\" http://localhost:3000/admin)",
+      "Bash(curl -s -X POST http://localhost:3000/api/auth/callback/credentials -H \"Content-Type: application/x-www-form-urlencoded\" -d \"email=simomore233%40gmail.com&password=Dragonslayer1%40%23cl&csrfToken=test&callbackUrl=%2Fadmin\" -w \"\\\\nHTTP %{http_code}\")",
+      "Bash(curl -s http://localhost:3000/api/auth/csrf)",
+      "Bash(curl -s -c /tmp/cookies2.txt http://localhost:3000/api/auth/csrf -o /tmp/csrf_response.txt)",
+      "Read(//tmp/**)",
+      "Bash(curl -s -c /tmp/cookies3.txt http://localhost:3000/api/auth/csrf)",
+      "Bash(node -e \"require\\('dotenv'\\).config\\({path:'.env.local'}\\); console.log\\('EMAIL:', process.env.ADMIN_EMAIL\\); console.log\\('PASS:', JSON.stringify\\(process.env.ADMIN_PASSWORD\\)\\);\")",
+      "Bash(node -e \"const fs=require\\('fs'\\); const content=fs.readFileSync\\('.env.local','utf8'\\); console.log\\(JSON.stringify\\(content\\)\\);\")",
+      "Bash(curl -s http://localhost:3000/api/debug)",
+      "Bash(curl -s -c /tmp/cookies4.txt http://localhost:3000/api/auth/csrf)",
+      "Bash(git init *)",
+      "Bash(git add *)"
+    ]
+  }
+}
